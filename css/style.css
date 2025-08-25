@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #1b4129;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.header {
+  height: 50px;
+  background-color: #c7c9c7;
+  opacity: 0.9;
+  position: fixed;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  top: 0;
+  z-index: 10;
+  border-radius: 10px;
+}
+
+.header img {
+  width: 100px;
+  height: 45px;
+  margin-right: auto;
+}
+
+.ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.ul li {
+  background-color: #11351e;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.ul li a {
+  color: aliceblue;
+  text-decoration: none;
+}
+
+.ul li:hover,
+.ul li a:hover {
+  background-color: antiquewhite;
+  color: #11351e;
+}
+h2 {
+  text-align: center;
+  color: #c9c9cb;
+  margin-top: 120px;
+}
+.hr1 {
+  width: 60px;
+  margin: 15px auto;
+  background-color: #b6b6b6;
+  height: 2px;
+}
+.parent {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 40px auto;
+  max-width: 1000px;
+  padding: 20px;
+  background-color: #b6b6b6;
+  border-radius: 10px;
+}
+.card {
+  border: 1px solid;
+  color: rgb(79, 34, 34);
+  width: 210px;
+  height: 410px;
+  text-align: center;
+  padding: 15px;
+  background-color: white;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: scale(1.03);
+}
+.card-title {
+  color: #11351e;
+  margin-bottom: 15px;
+}
+.circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 1px solid black;
+  margin: 10px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.pp {
+  font-size: 20px;
+  font-weight: bold;
+}
+.ppp {
+  font-size: 14px;
+}
+.hr2 {
+  width: 50px;
+  margin: auto;
+  height: 2px;
+  background-color: #000;
+  margin-bottom: 15px;
+}
+hr {
+  width: 170px;
+  margin: 15px auto;
+  height: 2px;
+  background-color: #000;
+}
+button {
+  width: 130px;
+  height: 45px;
+  color: aliceblue;
+  background-color: #1b4129;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: black;
+}
